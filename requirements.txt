@@ -1,0 +1,43 @@
+# 智能通风控制系统 - Python依赖清单
+# 安装方法: pip install -r requirements.txt
+
+# ==================== 核心依赖 ====================
+# GUI界面
+PyQt5>=5.15.0
+
+# 数值计算和数据处理
+numpy>=1.19.0
+pandas>=1.1.0
+
+# 数据可视化
+matplotlib>=3.3.0
+
+# ==================== 通信依赖 ====================
+# 串口通信（必须，用于传感器）
+pyserial>=3.5
+
+# Modbus协议（必须，用于传感器和PLC）
+modbus-tk>=1.1.2
+# 或者使用 pymodbus 作为替代:
+# pymodbus>=2.5.3
+
+# ==================== 可选依赖 ====================
+# HTTP通信（如果需要云平台对接）
+requests>=2.25.0
+
+# MQTT协议（如果使用MQTT云平台）
+paho-mqtt>=1.5.0
+
+# ==================== 开发依赖 ====================
+# 日志增强（可选）
+# colorlog>=6.6.0
+
+# ==================== 说明 ====================
+# 1. Python版本要求: 3.8 或更高
+# 2. 如果安装失败，可以逐个安装:
+#    pip install PyQt5
+#    pip install numpy pandas matplotlib
+#    pip install pyserial modbus-tk
+# 3. 如果网络不好，可以使用国内镜像:
+#    pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+
